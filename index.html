@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Alastair Crossley’s research in applied probability, stochastic processes and particle transport at Warwick.">
+    <title>Alastair Crossley</title>
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Profile and content layout adapted from Yaoyao Liu’s Minimal Light (CC0).
+         https://github.com/yaoyao-liu/minimal-light/tree/3786d5d480d2cfb1e384ae83bf43752998d78f80/html_source_file -->
+    <div class="wrapper">
+      <header class="profile">
+        <span class="avatar">
+          <img src="5731042a-7137-47b5-b5b1-ed29a6ed0f0d.jpeg" width="1170" height="1560" alt="Portrait of Alastair Crossley">
+        </span>
+        <a class="name" href="index.html" aria-current="page">Alastair Crossley</a>
+        <p class="role">Applied probabilist</p>
+        <p class="affiliation">Department of Statistics<br>University of Warwick</p>
+        <p class="contact">
+          <a href="mailto:alastair.crossley@warwick.ac.uk">alastair.crossley[at]warwick.ac.uk</a><br>
+          <a href="https://warwick.ac.uk/fac/sci/statistics/staff/research_students/crossley/">Warwick profile</a></p>
+        <ul class="profile-links" aria-label="Professional profiles">
+            <li>
+              <a href="https://scholar.google.com/citations?user=TyqWGxAAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar">
+                <img src="assets/icons/googlescholar.svg" width="18" height="18" alt="">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.researchgate.net/profile/Alastair-Crossley-2" aria-label="ResearchGate" title="ResearchGate">
+                <img src="assets/icons/researchgate.svg" width="18" height="18" alt="">
+              </a>
+            </li>
+            <li>
+              <a href="https://arxiv.org/search/physics?searchtype=author&amp;query=Crossley,+A" aria-label="Search arXiv for Crossley, A" title="Search arXiv for Crossley, A">
+                <img src="assets/icons/arxiv.svg" width="18" height="18" alt="">
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/alastairjcac-star" aria-label="GitHub" title="GitHub">
+                <img src="assets/icons/github.svg" width="18" height="18" alt="">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/alastaircrossley/" aria-label="LinkedIn" title="LinkedIn">
+                <img src="assets/icons/linkedin.svg" width="18" height="18" alt="">
+              </a>
+            </li>
+        </ul>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="#research">Research</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="activities.html">Activities</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main id="main-content" tabindex="-1">
+        <header class="page-header">
+          <h1>Biography</h1>
+          <p>I recently completed my PhD in applied probability at the
+            <a href="https://warwick.ac.uk/">University of Warwick</a>, under the joint supervision of
+            <a href="https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/kyprianou/">Andreas Kyprianou</a> and
+            <a href="https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/horton/">Emma Horton</a>.
+            My doctoral research formed part of the
+            <a href="https://warwick.ac.uk/fac/sci/statistics/postgrad/centre-for-doctoral-training/">Mathematics and Statistics CDT</a>
+            and <a href="https://mathrad.ac.uk/">MaTHRad</a>, an interdisciplinary research programme
+            studying the mathematics of radiation transport.</p>
+          <p>In February 2027, I will join the
+            <a href="https://www.psi.ch/en">Paul Scherrer Institute (PSI)</a> in Switzerland as a
+            postdoctoral fellow, working on stochastic modelling and nanodosimetry in proton therapy.</p>
+          <p id="education">Before coming to Warwick, I completed an MMath in Mathematics at the
+            <a href="https://www.bath.ac.uk/">University of Bath</a> in 2022. My master’s thesis,
+            <cite>Stochastic Processes in the Theory of Cosmic Rays</cite>, was supervised by
+            <a href="https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/kyprianou/">Andreas Kyprianou</a>.</p>
+        </header>
+
+        <section id="research" class="research" tabindex="-1" aria-labelledby="research-heading">
+          <h2 id="research-heading">Research</h2>
+          <p>I am an applied probabilist with research interests in stochastic analysis, Markov processes,
+            stochastic differential equations and branching processes.</p>
+          <p>I am particularly interested in how the stochastic behaviour of individual particles gives
+            rise to the collective behaviour of particle systems. My research combines probabilistic
+            techniques, such as spine decompositions and many-to-one identities, with numerical methods
+            and Monte Carlo simulation.</p>
+          <p>Much of my work is motivated by problems in radiation transport, including proton transport,
+            spatial branching-fragmentation processes and infinite-rate electron–photon cascades.
+            My broader research interests include scientific computing, sensitivity analysis and
+            uncertainty quantification, with applications in radiotherapy and nuclear science.</p>
+          <!-- For the next paper, copy a publication article. Give its heading and citation
+               unique IDs, then update the references to those IDs, the figure credit and the links. -->
+          <article class="publication" aria-labelledby="bragg-question">
+            <h3 id="bragg-question">Jump stochastic differential equations for proton transport</h3>
+            <p>We develop a mathematical framework for proton transport in which a proton’s energy,
+              position and direction evolve according to a system of jump stochastic differential
+              equations parametrised by track length. We model continuous energy loss through drift,
+              small-angle scattering through diffusion on the unit sphere, and discrete interactions
+              through state-dependent jumps.</p>
+            <p>Under suitable regularity and non-degeneracy assumptions, we use Malliavin calculus to
+              show that the resolvent of the underlying Markov process has a density. This density
+              lets us express the expected energy deposition in terms of individual proton tracks and
+              define the Bragg surface, a higher-dimensional generalisation of the classical Bragg curve.</p>
+            <p>The resulting framework connects microscopic particle dynamics with macroscopic energy
+              deposition and provides a mathematical basis for studying forward and inverse problems
+              arising in proton beam radiotherapy.</p>
+
+            <figure>
+              <a class="figure-detail" href="assets/bragg-surface.jpg" title="Open Figure 4 at full resolution">
+                <img src="assets/bragg-surface.jpg" width="1059" height="307"
+                  alt="The projected beam and its central slice widen with depth. The depth–dose curve rises gradually, peaks near the end of the beam’s range and then drops sharply.">
+              </a>
+              <figcaption>Simulated proton energy deposition. From left to right, a two-dimensional
+                projection of the Bragg surface, a cross-section through the three-dimensional profile
+                and the corresponding classical Bragg curve. Figure 4 from
+                <a href="https://doi.org/10.1098/rspa.2024.0687">Crossley et al. (2025)</a>,
+                <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+            </figure>
+
+            <div class="citation" id="bragg-citation">
+              <p><strong>Joint work with</strong> Karen Habermann, Emma Horton, Jere Koskela,
+                Andreas Kyprianou and Sarah Osman.</p>
+              <p><strong>Publication</strong>
+                <a href="https://doi.org/10.1098/rspa.2024.0687"><cite>Proceedings of the Royal Society A</cite> (2025)</a>.
+                <a class="open-access" href="https://wrap.warwick.ac.uk/id/eprint/189706/8/crossley-et-al-2025-jump-stochastic-differential-equations-for-the-characterization-of-the-bragg-peak-in-proton-beam.pdf">Open-access PDF</a></p>
+            </div>
+          </article>
+
+          <section class="publication" aria-labelledby="lineage-question">
+            <h3 id="lineage-question">Spatial branching-fragmentation with infinite-rate activity</h3>
+            <p>We develop a probabilistic framework for measure-valued particle systems combining
+              spatial Markovian motion, finite-rate branching and potentially infinite-rate fragmentation.
+              Our model connects classical branching Markov processes with growth-fragmentation theory,
+              allowing infinitely many fragmentation events to occur in finite time.</p>
+            <p>Using a martingale change of measure on the marked genealogical tree, we construct a
+              mass-biased spine decomposition. The spine switches particle types at a finite rate,
+              although its mass may undergo infinitely many jumps in finite time. This decomposition
+              yields a many-to-one representation for the first-moment semigroup.</p>
+            <p>The total mass of the system is generally a supermartingale. Using the many-to-one
+              representation, we derive a necessary and sufficient integral criterion for extinction
+              through mass depletion, meaning that the total mass converges to zero almost surely.
+              We apply the framework to electron–photon cascades, where it provides a basis for
+              spine-based Monte Carlo methods.</p>
+
+            <div class="citation">
+              <p><strong>Joint work with:</strong> Emma Horton and Andreas Kyprianou.</p>
+              <p><strong>Manuscript:</strong> In preparation.</p>
+            </div>
+          </section>
+
+          <section class="publication" aria-labelledby="cascade-question">
+            <h3 id="cascade-question">Electron–photon cascades</h3>
+            <p>This project builds on the classical analytical treatment of electromagnetic cascades by
+              <a href="https://doi.org/10.1103/PhysRev.51.220">Carlson and Oppenheimer (1937)</a>
+              and the subsequent probabilistic treatment by Theodore E. Harris in
+              <a href="https://link.springer.com/book/9783642518683"><cite>The Theory of Branching Processes</cite></a>.
+              I model electron–photon cascades as spatial, measure-valued branching processes that track
+              each particle's energy, position and direction. The model incorporates continuous energy
+              loss, angular diffusion, finite-rate pair production and infinite-rate bremsstrahlung.</p>
+            <p>In my thesis, I construct the cascade pathwise by progressively lowering the energy-fraction
+              threshold for photon births, whilst retaining the energy loss associated with all
+              bremsstrahlung emissions. I derive a semimartingale representation and establish a
+              first-moment theory that recovers classical cascade equations under suitable high-energy
+              assumptions. The passage from weak to pointwise density equations requires additional
+              regularity and integrability conditions.</p>
+            <p>Building on my work on spatial branching-fragmentation processes, I investigate the use
+              of many-to-one representations in developing spine-based Monte Carlo methods. My ongoing
+              research focuses on higher moments, genealogical structures and the asymptotic behaviour
+              of electron–photon cascades.</p>
+
+            <div class="citation">
+              <p><strong>Status:</strong> Research in progress.</p>
+            </div>
+          </section>
+        </section>
+
+        <section aria-labelledby="interests">
+          <h2 id="interests">Beyond research</h2>
+          <p>Outside mathematics, I enjoy rugby, CrossFit and Olympic weightlifting. I've been dancing
+            salsa and Argentine tango for several years, so if you know of any good milongas or salsa
+            socials, do let me know! I also play drums in the band
+            <a href="https://open.spotify.com/artist/5fMnykh7mPIxbq4uUi5SJJ">Angel Vile</a>.</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
